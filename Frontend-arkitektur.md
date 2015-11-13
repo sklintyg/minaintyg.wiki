@@ -31,9 +31,14 @@ module-deps.json   (ingående dependencies, i princip alla .js under resp. katal
 
 common-delen av min intyg [byggs enligt samma princip](https://github.com/sklintyg/webcert/wiki/Frontend-arkitektur#byggprocess) som andra moduler i intygsprojekten.
 
+###intygstyper
+Varje intygstyp har ett eget subprojekt under intygstyper repot. 
+
+
+###minaintyg
+
 ##Egenutvecklade komponenter
 
-##Byggprocess
-Mina intyg följer samma 
+
 
 ##Modulladdning

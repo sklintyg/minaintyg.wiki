@@ -17,8 +17,23 @@ Koden som utgör frontend är distribuerad i 3 olika repositories:
 ###common
 Gemensamma komponenter som används av flera intygstyper i applikationen är samlade under:
 `/web/src/main/resources/META-INF/resources/webjars/common/minaintyg/js`
+
+Till skilland från den mer komplexa applikationen webcert är koden organiserad utifrån typ av komponent:
+```
+/controllers
+/directives
+/filters
+/services
+messages.js        (gemensamma resource keyes)
+module.js          (module definition)
+module-deps.json   (ingående dependencies, i princip alla .js under resp. katalog)
+```
+
+common-delen av min intyg [byggs enligt samma princip](https://github.com/sklintyg/webcert/wiki/Frontend-arkitektur#byggprocess) som andra moduler i intygsprojekten.
+
 ##Egenutvecklade komponenter
 
 ##Byggprocess
+Mina intyg följer samma 
 
 ##Modulladdning

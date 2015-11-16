@@ -32,7 +32,12 @@ module-deps.json   (listar dependencies)
 common-delen av min intyg [byggs enligt samma princip](https://github.com/sklintyg/webcert/wiki/Frontend-arkitektur#byggprocess) som andra moduler i intygsprojekten.
 
 ###intygstyper
-Varje intygstyp har ett eget subprojekt under intygstyper repot. Delarna som implementerar funktionalitet för Mina Intyg för en intygstyp ligger under `/src/main/resources/META-INF/resources/webjars/<intygstyp>/minaintyg` och innehåller vyer och funktioner för att visa och skicka intyg av den aktuella typen. En gemensam struktur för alla intygstyper är:
+Varje intygstyp har ett eget subprojekt under intygstyper repot. Delarna som implementerar funktionalitet för Mina Intyg för en intygstyp ligger under `/src/main/resources/META-INF/resources/webjars/<intygstyp>/minaintyg`. Alla intygstyper implementerar Mina Intyg funktionalitet för att:
+
+* visa en innevånaranpassad "read-only" vy av ett intyg
+* lista mottagare och välja att skicka vidare intyget dit.
+
+En gemensam struktur för alla intygstyper är:
 
 ```
 /css                   (intygstyp-specifika css regler/overrides)
@@ -88,7 +93,8 @@ Under `/web/src/main/webapp` finns klienddelarna av Mina Intyg. Koden här omfat
 ```
 
 ##Egenutvecklade komponenter
-
-
+mvk-topbar?
 
 ##Modulladdning
+Precis som för [webcert](https://github.com/sklintyg/webcert/wiki/Frontend-arkitektur#user-content-modulsystem---bootstrapping-av-appen) används en egen bootstrapping för att dynamiskt ladda de klientresurser som applikationen behöver (baserat på de intygstyper som finns aktiverade). 
+Även i Mina intyg kan applikationen instrueras att ladda **.min** sammanslagna filer eller enstaka resurser var för sig (ominifierade) mha miljövariabeln `minaintyg.useMinifiedJavaScript`

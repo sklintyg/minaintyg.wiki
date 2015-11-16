@@ -26,7 +26,7 @@ Till skilland från den mer komplexa applikationen webcert är koden organiserad
 /services
 messages.js        (gemensamma resource keyes)
 module.js          (module definition)
-module-deps.json   (ingående dependencies, i princip alla .js under resp. katalog)
+module-deps.json   (listar dependencies)
 ```
 
 common-delen av min intyg [byggs enligt samma princip](https://github.com/sklintyg/webcert/wiki/Frontend-arkitektur#byggprocess) som andra moduler i intygsprojekten.
@@ -53,38 +53,38 @@ Varje intygstyp har ett eget subprojekt under intygstyper repot. Delarna som imp
 
 ###minaintyg
 
+Under `/web/src/main/webapp` finns klienddelarna av Mina Intyg. Koden här omfattar själva skelettet för applikationen som navigation, listning av intyg mm som _inte_ är intygstypsspecifikt.  
 ```
 ├── WEB-INF
-│   └── pages            (innehåller jsp entrypoints för app)
+│   └── pages            (innehåller bla start.jsp - entrypoint för /app.js)
 ├── app
 │   ├── base
-│   │   ├── app.js       (app bootstrapping kod)
-│   │   └── app.min.js   (genererad sammanslagen fil)
+│   │   └── app.js       (o-inloggad app)
 │   ├── directives
 │   ├── filters
 │   ├── ie
 │   ├── partials
 │   ├── services
-│   ├── views            (vy + controller grupperat per feature)
+│   ├── views            (vy + controllers grupperat per feature)
 │   │   ├── about
 │   │   ├── consent
 │   │   ├── error
 │   │   ├── help
 │   │   └── list
 │   ├── app-deps.json    (definerar appens dependencies)
-│   ├── app.js           
-│   ├── app.min.js
-│   ├── messages.js
-│   ├── router.js
-│   └── templates.js
+│   ├── app.js           (main app definition och bootstrapping)
+│   ├── app.min.js       (genererad minifierad fil med alla js+templates)
+│   ├── messages.js      (resource-keys för dessa delar)
+│   ├── router.js        (ui-router definition)
+│   └── templates.js     (genererad fil med alla .html templates)
 ├── css
-├── health-check
+├── health-check         (pingdom jsp util)
 ├── img
-├── mvk-topbar
-├── error.jsp
-├── index.jsp
-├── version.jsp
-└── welcome.jsp
+├── mvk-topbar           (statiska resurser för att få till mvk topbar utseende)
+├── error.jsp            
+├── index.jsp            (Default startsida med inloggning - startar base/app.js)
+├── version.jsp          (versions info)
+└── welcome.jsp          (dev login funktioner)
 ```
 
 ##Egenutvecklade komponenter

@@ -95,6 +95,9 @@ Under `/web/src/main/webapp` finns klienddelarna av Mina Intyg. Koden här omfat
 ##Egenutvecklade komponenter
 mvk-topbar?
 
-##Modulladdning
-Precis som för [webcert](https://github.com/sklintyg/webcert/wiki/Frontend-arkitektur#user-content-modulsystem---bootstrapping-av-appen) används en egen bootstrapping för att dynamiskt ladda de klientresurser som applikationen behöver (baserat på de intygstyper som finns aktiverade). 
-Även i Mina intyg kan applikationen instrueras att ladda **.min** sammanslagna filer eller enstaka resurser var för sig (ominifierade) mha miljövariabeln `minaintyg.useMinifiedJavaScript`
+##Modulladdning - Bootstrapping av applikationen
+Precis som för [webcert](https://github.com/sklintyg/webcert/wiki/Frontend-arkitektur#user-content-modulsystem---bootstrapping-av-appen) används en egen bootstrapping för att först dynamiskt ladda de klientresurser som applikationen behöver (baserat på de intygstyper som finns aktiverade). 
+
+Som standard laddas den minifierade varianten av resurser, men kan overridas av en miljövariable. För att vid utveckling starta appen med ominifierade resurser kör:
+
+`minaintyg/web>$ mvn jetty:run -Dminaintyg.useMinifiedJavaScript=false`

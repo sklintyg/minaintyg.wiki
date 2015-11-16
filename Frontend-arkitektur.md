@@ -18,7 +18,7 @@ Koden som utgör frontend är distribuerad i 3 olika repositories:
 Gemensamma komponenter som används av flera intygstyper i applikationen är samlade under:
 `/web/src/main/resources/META-INF/resources/webjars/common/minaintyg/js`
 
-Till skilland från den mer komplexa applikationen webcert är koden organiserad utifrån typ av komponent:
+Till skillnad från den mer komplexa applikationen webcert är koden organiserad utifrån _typ_ av komponent snarare än per feature:
 ```
 /controllers
 /directives

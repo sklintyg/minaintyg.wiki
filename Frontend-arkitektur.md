@@ -93,8 +93,10 @@ Under `/web/src/main/webapp` finns klienddelarna av Mina Intyg. Koden här omfat
 └── welcome.jsp          (dev login funktioner)
 ```
 
+Applikation har 2 olika entrypoints, `app/base/app.js` som används för index.jsp, error.jsp etc samt `app/app.js`som startar den fulla applikationen efter inloggning.
+
 ##Applikationsskikt
-Mina Intyg klienten innehåller standard angular komponenttyper och konstruktioner, där det framförallt har framtagits en del directives.
+Mina Intyg klienten innehåller standard angular komponenttyper och konstruktioner, där det framförallt har framtagits en del återanvändbara directives för att visa mvk-navigation (mvk-top-bar) och för att visa/skicka intyg (mi-field mm)
 
 ![minaintyg-components-image](images/minaintyg-components.png)
 

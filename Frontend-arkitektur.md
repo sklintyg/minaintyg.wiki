@@ -59,6 +59,7 @@ En gemensam struktur för alla intygstyper är:
 ###minaintyg
 
 Under `/web/src/main/webapp` finns klienddelarna av Mina Intyg. Koden här omfattar själva skelettet för applikationen som navigation, listning av intyg mm som _inte_ är intygstypsspecifikt.  
+
 ```
 ├── WEB-INF
 │   └── pages            (innehåller bla start.jsp - entrypoint för /app.js)
@@ -92,11 +93,15 @@ Under `/web/src/main/webapp` finns klienddelarna av Mina Intyg. Koden här omfat
 └── welcome.jsp          (dev login funktioner)
 ```
 
-##Egenutvecklade komponenter
-mvk-topbar?
+##Applikationsskikt
+Mina Intyg klienten innehåller standard angular komponenttyper och konstruktioner, där det framförallt har framtagits en del directives.
+
+![minaintyg-components-image](images/minaintyg-components.png)
 
 ##Modulladdning - Bootstrapping av applikationen
-Precis som för [webcert](https://github.com/sklintyg/webcert/wiki/Frontend-arkitektur#user-content-modulsystem---bootstrapping-av-appen) används en egen bootstrapping för att först dynamiskt ladda de klientresurser som applikationen behöver (baserat på de intygstyper som finns aktiverade). 
+Precis som för [webcert](https://github.com/sklintyg/webcert/wiki/Frontend-arkitektur#user-content-modulsystem---bootstrapping-av-appen) används en egen bootstrapping för att dynamiskt ladda de klientresurser som applikationen behöver (baserat på de intygstyper som finns aktiverade i systemet). 
+
+![minaintyg-bootstrapping-image](images/minaintyg-bootstrapping.png)
 
 Som standard laddas den minifierade varianten av resurser, men kan overridas av en miljövariable. För att vid utveckling starta appen med ominifierade resurser kör:
 

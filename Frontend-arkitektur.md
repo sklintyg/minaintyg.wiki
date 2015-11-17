@@ -37,7 +37,7 @@ Varje intygstyp har ett eget subprojekt under intygstyper repot. Delarna som imp
 * visa en innevånaranpassad "read-only" vy av ett intyg
 * lista mottagare och välja att skicka vidare intyget dit.
 
-I [intygstyper wiki]()https://github.com/sklintyg/intygstyper/wiki/Intygstyper---modulsystem) finns lite mer förklaring kring modulsystemet.
+I [intygstyper wiki](https://github.com/sklintyg/intygstyper/wiki/Intygstyper---modulsystem) finns lite mer förklaring kring modulsystemet.
 
 En gemensam struktur för alla intygstyper är:
 

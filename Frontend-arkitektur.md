@@ -105,6 +105,6 @@ Precis som för [webcert](https://github.com/sklintyg/webcert/wiki/Frontend-arki
 
 ![minaintyg-bootstrapping-image](images/minaintyg-bootstrapping.png)
 
-Som standard laddas den minifierade varianten av resurser, men kan overridas av en miljövariable. För att vid utveckling starta appen med ominifierade resurser kör:
+Som standard laddas den minifierade varianten av resurser, men kan overridas av en miljövariabel. För att vid utveckling starta appen med ominifierade resurser startar man applikationen med:
 
 `minaintyg/web>$ mvn jetty:run -Dminaintyg.useMinifiedJavaScript=false`
